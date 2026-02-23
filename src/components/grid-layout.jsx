@@ -38,7 +38,6 @@ function Gridlayout() {
 
                     return (
                         <div className={item.className} onClick={(e) => Clicked(e)} key={item.index}>
-                            x
                         </div>
                     )
                 })}
